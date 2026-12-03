@@ -1,5 +1,24 @@
 [
   {
+    "last_updated": "2026-12-03 09:39 UTC",
+    "total": 0,
+    "total_ideal": 0,
+    "total_loose": 0,
+    "scan_source": "product_finder_creator_connections",
+    "creator_connection_asins_loaded": 1451501,
+    "creator_connection_matches": 26,
+    "creator_connection_rows_scanned": 771426,
+    "product_finder_candidates": 1000,
+    "product_finder_pages_scanned": 10,
+    "skip_counts": {
+      "too_many_videos": 1,
+      "too_many_influencer_videos": 10,
+      "rating_too_low": 14,
+      "monthly_revenue_too_low": 1
+    },
+    "tokens_used": 116
+  },
+  {
     "last_updated": "2026-12-02 05:15 UTC",
     "total": 0,
     "total_ideal": 0,
@@ -341,23 +360,5 @@
       "monthly_revenue_too_low": 74
     },
     "tokens_used": 215
-  },
-  {
-    "last_updated": "2026-11-12 16:28 UTC",
-    "total": 0,
-    "total_ideal": 0,
-    "total_loose": 0,
-    "scan_source": "product_finder_creator_connections",
-    "creator_connection_asins_loaded": 1568087,
-    "creator_connection_matches": 28,
-    "creator_connection_rows_scanned": 771426,
-    "product_finder_candidates": 1000,
-    "product_finder_pages_scanned": 10,
-    "skip_counts": {
-      "rating_too_low": 12,
-      "too_many_influencer_videos": 14,
-      "monthly_revenue_too_low": 2
-    },
-    "tokens_used": 113
   }
 ]
